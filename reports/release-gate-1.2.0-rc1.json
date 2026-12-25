@@ -1,0 +1,160 @@
+{
+  "version": "1.2.0-rc1",
+  "dataset_cases": 24,
+  "accuracy": 0.0,
+  "macro_f1": 0.0,
+  "mean_confidence": 0.05,
+  "passed": false,
+  "dataset_sha256": "3d514ea34e00cf17827c816c69e77711fb9968b3cd45cbe130201c9a1c2535cf",
+  "predictions": [
+    {
+      "id": 1,
+      "expected": "leave",
+      "predicted": "unknown",
+      "correct": false
+    },
+    {
+      "id": 2,
+      "expected": "leave",
+      "predicted": "unknown",
+      "correct": false
+    },
+    {
+      "id": 3,
+      "expected": "leave",
+      "predicted": "unknown",
+      "correct": false
+    },
+    {
+      "id": 4,
+      "expected": "leave",
+      "predicted": "unknown",
+      "correct": false
+    },
+    {
+      "id": 5,
+      "expected": "security",
+      "predicted": "unknown",
+      "correct": false
+    },
+    {
+      "id": 6,
+      "expected": "security",
+      "predicted": "unknown",
+      "correct": false
+    },
+    {
+      "id": 7,
+      "expected": "security",
+      "predicted": "unknown",
+      "correct": false
+    },
+    {
+      "id": 8,
+      "expected": "security",
+      "predicted": "unknown",
+      "correct": false
+    },
+    {
+      "id": 9,
+      "expected": "expenses",
+      "predicted": "unknown",
+      "correct": false
+    },
+    {
+      "id": 10,
+      "expected": "expenses",
+      "predicted": "unknown",
+      "correct": false
+    },
+    {
+      "id": 11,
+      "expected": "expenses",
+      "predicted": "unknown",
+      "correct": false
+    },
+    {
+      "id": 12,
+      "expected": "expenses",
+      "predicted": "unknown",
+      "correct": false
+    },
+    {
+      "id": 13,
+      "expected": "remote_work",
+      "predicted": "unknown",
+      "correct": false
+    },
+    {
+      "id": 14,
+      "expected": "remote_work",
+      "predicted": "unknown",
+      "correct": false
+    },
+    {
+      "id": 15,
+      "expected": "remote_work",
+      "predicted": "unknown",
+      "correct": false
+    },
+    {
+      "id": 16,
+      "expected": "remote_work",
+      "predicted": "unknown",
+      "correct": false
+    },
+    {
+      "id": 17,
+      "expected": "it_support",
+      "predicted": "unknown",
+      "correct": false
+    },
+    {
+      "id": 18,
+      "expected": "it_support",
+      "predicted": "unknown",
+      "correct": false
+    },
+    {
+      "id": 19,
+      "expected": "it_support",
+      "predicted": "unknown",
+      "correct": false
+    },
+    {
+      "id": 20,
+      "expected": "onboarding",
+      "predicted": "unknown",
+      "correct": false
+    },
+    {
+      "id": 21,
+      "expected": "onboarding",
+      "predicted": "unknown",
+      "correct": false
+    },
+    {
+      "id": 22,
+      "expected": "benefits",
+      "predicted": "unknown",
+      "correct": false
+    },
+    {
+      "id": 23,
+      "expected": "benefits",
+      "predicted": "unknown",
+      "correct": false
+    },
+    {
+      "id": 24,
+      "expected": "conduct",
+      "predicted": "unknown",
+      "correct": false
+    }
+  ],
+  "thresholds": {
+    "accuracy": 0.75,
+    "macro_f1": 0.7
+  },
+  "decision": "BLOCK"
+}

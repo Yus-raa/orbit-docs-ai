@@ -1,0 +1,14 @@
+Orbit Docs AI API - automated test results
+==========================================
+
+Command: python -m pytest -q
+Result: 34 passed
+Exit code: 0
+
+Additional smoke test:
+Command: python smoke_test.py http://127.0.0.1:8765
+Result: 4 checks passed (health, readiness, unauthenticated request rejection, question answer).
+
+Syntax check:
+Command: python -m compileall -q aiapi tests
+Result: passed

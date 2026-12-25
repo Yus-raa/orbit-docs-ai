@@ -1,0 +1,312 @@
+[
+  {
+    "version": "1.0.0",
+    "dataset_cases": 24,
+    "accuracy": 0.75,
+    "macro_f1": 0.8738,
+    "mean_confidence": 0.7222,
+    "passed": true,
+    "dataset_sha256": "3d514ea34e00cf17827c816c69e77711fb9968b3cd45cbe130201c9a1c2535cf",
+    "predictions": [
+      {
+        "id": 1,
+        "expected": "leave",
+        "predicted": "leave",
+        "correct": true
+      },
+      {
+        "id": 2,
+        "expected": "leave",
+        "predicted": "unknown",
+        "correct": false
+      },
+      {
+        "id": 3,
+        "expected": "leave",
+        "predicted": "leave",
+        "correct": true
+      },
+      {
+        "id": 4,
+        "expected": "leave",
+        "predicted": "unknown",
+        "correct": false
+      },
+      {
+        "id": 5,
+        "expected": "security",
+        "predicted": "security",
+        "correct": true
+      },
+      {
+        "id": 6,
+        "expected": "security",
+        "predicted": "unknown",
+        "correct": false
+      },
+      {
+        "id": 7,
+        "expected": "security",
+        "predicted": "security",
+        "correct": true
+      },
+      {
+        "id": 8,
+        "expected": "security",
+        "predicted": "security",
+        "correct": true
+      },
+      {
+        "id": 9,
+        "expected": "expenses",
+        "predicted": "expenses",
+        "correct": true
+      },
+      {
+        "id": 10,
+        "expected": "expenses",
+        "predicted": "unknown",
+        "correct": false
+      },
+      {
+        "id": 11,
+        "expected": "expenses",
+        "predicted": "expenses",
+        "correct": true
+      },
+      {
+        "id": 12,
+        "expected": "expenses",
+        "predicted": "unknown",
+        "correct": false
+      },
+      {
+        "id": 13,
+        "expected": "remote_work",
+        "predicted": "remote_work",
+        "correct": true
+      },
+      {
+        "id": 14,
+        "expected": "remote_work",
+        "predicted": "remote_work",
+        "correct": true
+      },
+      {
+        "id": 15,
+        "expected": "remote_work",
+        "predicted": "remote_work",
+        "correct": true
+      },
+      {
+        "id": 16,
+        "expected": "remote_work",
+        "predicted": "remote_work",
+        "correct": true
+      },
+      {
+        "id": 17,
+        "expected": "it_support",
+        "predicted": "unknown",
+        "correct": false
+      },
+      {
+        "id": 18,
+        "expected": "it_support",
+        "predicted": "it_support",
+        "correct": true
+      },
+      {
+        "id": 19,
+        "expected": "it_support",
+        "predicted": "it_support",
+        "correct": true
+      },
+      {
+        "id": 20,
+        "expected": "onboarding",
+        "predicted": "onboarding",
+        "correct": true
+      },
+      {
+        "id": 21,
+        "expected": "onboarding",
+        "predicted": "onboarding",
+        "correct": true
+      },
+      {
+        "id": 22,
+        "expected": "benefits",
+        "predicted": "benefits",
+        "correct": true
+      },
+      {
+        "id": 23,
+        "expected": "benefits",
+        "predicted": "benefits",
+        "correct": true
+      },
+      {
+        "id": 24,
+        "expected": "conduct",
+        "predicted": "conduct",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "version": "1.1.0",
+    "dataset_cases": 24,
+    "accuracy": 0.875,
+    "macro_f1": 0.9405,
+    "mean_confidence": 0.8472,
+    "passed": true,
+    "dataset_sha256": "3d514ea34e00cf17827c816c69e77711fb9968b3cd45cbe130201c9a1c2535cf",
+    "predictions": [
+      {
+        "id": 1,
+        "expected": "leave",
+        "predicted": "leave",
+        "correct": true
+      },
+      {
+        "id": 2,
+        "expected": "leave",
+        "predicted": "leave",
+        "correct": true
+      },
+      {
+        "id": 3,
+        "expected": "leave",
+        "predicted": "leave",
+        "correct": true
+      },
+      {
+        "id": 4,
+        "expected": "leave",
+        "predicted": "unknown",
+        "correct": false
+      },
+      {
+        "id": 5,
+        "expected": "security",
+        "predicted": "security",
+        "correct": true
+      },
+      {
+        "id": 6,
+        "expected": "security",
+        "predicted": "security",
+        "correct": true
+      },
+      {
+        "id": 7,
+        "expected": "security",
+        "predicted": "security",
+        "correct": true
+      },
+      {
+        "id": 8,
+        "expected": "security",
+        "predicted": "security",
+        "correct": true
+      },
+      {
+        "id": 9,
+        "expected": "expenses",
+        "predicted": "expenses",
+        "correct": true
+      },
+      {
+        "id": 10,
+        "expected": "expenses",
+        "predicted": "unknown",
+        "correct": false
+      },
+      {
+        "id": 11,
+        "expected": "expenses",
+        "predicted": "expenses",
+        "correct": true
+      },
+      {
+        "id": 12,
+        "expected": "expenses",
+        "predicted": "unknown",
+        "correct": false
+      },
+      {
+        "id": 13,
+        "expected": "remote_work",
+        "predicted": "remote_work",
+        "correct": true
+      },
+      {
+        "id": 14,
+        "expected": "remote_work",
+        "predicted": "remote_work",
+        "correct": true
+      },
+      {
+        "id": 15,
+        "expected": "remote_work",
+        "predicted": "remote_work",
+        "correct": true
+      },
+      {
+        "id": 16,
+        "expected": "remote_work",
+        "predicted": "remote_work",
+        "correct": true
+      },
+      {
+        "id": 17,
+        "expected": "it_support",
+        "predicted": "it_support",
+        "correct": true
+      },
+      {
+        "id": 18,
+        "expected": "it_support",
+        "predicted": "it_support",
+        "correct": true
+      },
+      {
+        "id": 19,
+        "expected": "it_support",
+        "predicted": "it_support",
+        "correct": true
+      },
+      {
+        "id": 20,
+        "expected": "onboarding",
+        "predicted": "onboarding",
+        "correct": true
+      },
+      {
+        "id": 21,
+        "expected": "onboarding",
+        "predicted": "onboarding",
+        "correct": true
+      },
+      {
+        "id": 22,
+        "expected": "benefits",
+        "predicted": "benefits",
+        "correct": true
+      },
+      {
+        "id": 23,
+        "expected": "benefits",
+        "predicted": "benefits",
+        "correct": true
+      },
+      {
+        "id": 24,
+        "expected": "conduct",
+        "predicted": "conduct",
+        "correct": true
+      }
+    ]
+  }
+]

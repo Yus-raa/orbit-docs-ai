@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "text": "What is the annual leave policy?",
+    "expected_label": "leave"
+  },
+  {
+    "id": 2,
+    "text": "How do I request timeoff?",
+    "expected_label": "leave"
+  },
+  {
+    "id": 3,
+    "text": "Can I take sick absence?",
+    "expected_label": "leave"
+  },
+  {
+    "id": 4,
+    "text": "Where is the time off process?",
+    "expected_label": "leave"
+  },
+  {
+    "id": 5,
+    "text": "How should I report a phishing email?",
+    "expected_label": "security"
+  },
+  {
+    "id": 6,
+    "text": "I need help with cyber protection",
+    "expected_label": "security"
+  },
+  {
+    "id": 7,
+    "text": "What do I do after a data breach?",
+    "expected_label": "security"
+  },
+  {
+    "id": 8,
+    "text": "How can I keep my account secure?",
+    "expected_label": "security"
+  },
+  {
+    "id": 9,
+    "text": "How do I claim travel reimbursement?",
+    "expected_label": "expenses"
+  },
+  {
+    "id": 10,
+    "text": "Where do I submit receipts?",
+    "expected_label": "expenses"
+  },
+  {
+    "id": 11,
+    "text": "Please explain expense claimback",
+    "expected_label": "expenses"
+  },
+  {
+    "id": 12,
+    "text": "What expenses are covered?",
+    "expected_label": "expenses"
+  },
+  {
+    "id": 13,
+    "text": "Can I work from home?",
+    "expected_label": "remote_work"
+  },
+  {
+    "id": 14,
+    "text": "What is the hybrid workplace policy?",
+    "expected_label": "remote_work"
+  },
+  {
+    "id": 15,
+    "text": "How many office days are required?",
+    "expected_label": "remote_work"
+  },
+  {
+    "id": 16,
+    "text": "Is telework allowed?",
+    "expected_label": "remote_work"
+  },
+  {
+    "id": 17,
+    "text": "I need internet access assistance",
+    "expected_label": "it_support"
+  },
+  {
+    "id": 18,
+    "text": "How do I open an IT ticket?",
+    "expected_label": "it_support"
+  },
+  {
+    "id": 19,
+    "text": "The computer network is down",
+    "expected_label": "it_support"
+  },
+  {
+    "id": 20,
+    "text": "What happens during new employee orientation?",
+    "expected_label": "onboarding"
+  },
+  {
+    "id": 21,
+    "text": "Where is the joining guide?",
+    "expected_label": "onboarding"
+  },
+  {
+    "id": 22,
+    "text": "What health insurance benefits are offered?",
+    "expected_label": "benefits"
+  },
+  {
+    "id": 23,
+    "text": "Tell me about medical coverage",
+    "expected_label": "benefits"
+  },
+  {
+    "id": 24,
+    "text": "How do I report workplace harassment?",
+    "expected_label": "conduct"
+  }
+]

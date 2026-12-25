@@ -1,0 +1,28 @@
+# Python stuff
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local config and secrets
+.env
+.env.*
+!.env.example
+
+# Local database and uploaded user documents
+data/app.db
+data/uploads/*
+!data/uploads/.gitkeep
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Module 9 generated local state
+mlruns/
+.venv/
+__pycache__/
+.pytest_cache/

@@ -1,0 +1,14 @@
+{
+  "requests": 40,
+  "error_count": 2,
+  "error_rate": 0.05,
+  "p95_latency_ms": 0.015,
+  "baseline_unknown_ratio": 0.208,
+  "current_unknown_ratio": 1.0,
+  "drift_detected": true,
+  "alert_triggered": true,
+  "alert_reasons": [
+    "error rate above 3%",
+    "input drift detected"
+  ]
+}
