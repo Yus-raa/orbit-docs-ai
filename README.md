@@ -179,18 +179,3 @@ This is a **production-style learning project**, not a claim that a single-proce
 
 The local mock provider and keyword retrieval are deliberately lightweight. They demonstrate the provider interface, retrieval flow and safe failure handling without requiring paid inference. They are not a replacement for a full semantic RAG pipeline.
 
-## 11. Submission checklist
-
-- [x] Complete source code
-- [x] Automated Pytest cases
-- [x] Test run summary (`TEST_RESULTS.txt`)
-- [x] Installation and execution instructions
-- [x] OpenAPI documentation preview screenshots in `screenshots/` (actual interactive Swagger UI is served at `/docs`)
-- [ ] Push this folder to your own GitHub account and add the repository URL to your submission form
-
-No virtual environment, local database, API key or `.env` file is included.
-
-
-## Module 9 — MLOps & LLMOps
-
-See [README_MODULE9.md](README_MODULE9.md) for the versioned AI service, MLflow experiments, golden-set evaluation, release gate, monitoring/drift simulation, CI workflow and rollback walkthrough.
